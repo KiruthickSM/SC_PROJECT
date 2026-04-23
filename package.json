@@ -1,0 +1,28 @@
+{
+  "name": "notification-system",
+  "version": "1.0.0",
+  "description": "Notification Management System with Email Alerts and Azure DevOps Integration",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "client": "cd frontend && npm run dev",
+    "server": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "start": "cd backend && npm start",
+    "build": "cd frontend && npm run build",
+    "preview": "cd frontend && npm run preview"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "notifications",
+    "email-alerts",
+    "azure-devops",
+    "react",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}
